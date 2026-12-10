@@ -1,6 +1,5 @@
 from datetime import datetime
 
-
 def intro():
     print(f"""
               ╔═╗╦╔═╦═╗╔═╗╔═╗╦ ╦╦ ╦  ┬   ┬
@@ -8,4 +7,3 @@ def intro():
               ╚═╝╩ ╩╩╚═╚═╝╩   ╩ ╚╩╝  ┴   ┴
 Скрепыш++ v 0.0001, {datetime.now()}
 """)
-
